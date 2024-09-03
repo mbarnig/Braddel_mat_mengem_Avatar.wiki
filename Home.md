@@ -2,7 +2,7 @@ Welcome to the Braddel_mat_mengem_Avatar wiki!
 
 To test the schreifmaschinn.lu API in a NEXTJS/React application, I first created a new local project on my computer, from scratch, with the command `npx create-next-app@latest`. 
 
-![project](public/project.png)
+![project](https://github.com/mbarnig/Braddel_mat_mengem_Avatar/blob/master/public/project.png)
 
 I asked ChatGPT to convert the following curl command, about posting a .wav file to the schreifmaschinn.lu API, to a NextJS app :        
 
