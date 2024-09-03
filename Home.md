@@ -1,6 +1,6 @@
 Welcome to the Braddel_mat_mengem_Avatar wiki!
 
-To test the schreifmaschinn.lu API in a NEXTJS/React application, I first created a new project from scratch with the command `npx create-next-app@latest`. 
+To test the schreifmaschinn.lu API in a NEXTJS/React application, I first created a new local project from scratch on my computer with the command `npx create-next-app@latest`. 
 
 ![]()
 
@@ -17,4 +17,10 @@ Here is the response from ChatGPT :
 
 ![]()
 
-I replaced the code in the file `app/page.tsx` with the script provided by ChatGPT, with the prefix `"use client"`, to comply to the [Rules of Hooks](https://react.dev/warnings/invalid-hook-call-warning).
+I replaced the code in the file `app/page.tsx` with the script provided by ChatGPT, with the prefix `"use client";`, to comply to the [Rules of Hooks](https://react.dev/warnings/invalid-hook-call-warning).
+
+In the next step I executed the commands `rpm install` and `npm run dev` in the project folder. Here are the related logs written to the terminal:   
+
+[]()
+
+To view the application I entered the url localhost:3000 in a Chrome browser.
