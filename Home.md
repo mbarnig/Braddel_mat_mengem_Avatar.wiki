@@ -17,4 +17,4 @@ Here is the response from ChatGPT :
 
 ![]()
 
-I replaced the code in the file `app/page.tsx` with the script provided by ChatGPT, with the prefix `"use client"` to comply to the [Rules of Hooks](https://react.dev/warnings/invalid-hook-call-warning).
+I replaced the code in the file `app/page.tsx` with the script provided by ChatGPT, with the prefix `"use client"`, to comply to the [Rules of Hooks](https://react.dev/warnings/invalid-hook-call-warning).
