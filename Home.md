@@ -23,7 +23,7 @@ I replaced the code in the file `/app/page.tsx` with the script provided by Chat
 
 In the next step I executed the commands `npm install` and `npm run dev` in the project folder. Here are the related logs written to the terminal:   
 
-[]()
+![Compilation](https://github.com/mbarnig/Braddel_mat_mengem_Avatar/blob/master/public/success.png)
 
 To test the application, I entered the url localhost:3000 in a Chrome browser and uploaded an audio .wav file with the spoken first sentence of the epos "De Nordwand an d'Sonn". It works like a charm. Here are the results:   
 
