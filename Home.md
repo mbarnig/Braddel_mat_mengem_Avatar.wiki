@@ -23,4 +23,6 @@ In the next step I executed the commands `rpm install` and `npm run dev` in the 
 
 []()
 
-To view the application I entered the url localhost:3000 in a Chrome browser.
+To test the application I entered the url localhost:3000 in a Chrome browser and uploaded an audio .wav file with the spoken first sentence of the epos "De Nordwand and d'Sonn". It works like a charm. Here are the results:   
+
+[]()
