@@ -27,4 +27,4 @@ In the next step I executed the commands `npm install` and `npm run dev` in the 
 
 To test the application, I entered the url localhost:3000 in a Chrome browser and uploaded an audio .wav file with the spoken first sentence of the epos "De Nordwand an d'Sonn". It works like a charm. Here are the results:   
 
-[]()
+![Browser 3000](https://github.com/mbarnig/Braddel_mat_mengem_Avatar/blob/master/public/browser-3000.png)
